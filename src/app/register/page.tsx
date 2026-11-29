@@ -85,7 +85,7 @@ export default function RegisterPage() {
         <div className="mb-6 text-center">
           <h1 className="text-2xl font-bold tracking-tight">Crear cuenta</h1>
           <p className="mt-1 text-sm text-muted-foreground">
-            Registrate en Hualas Patagónico
+            Registrate en Embajador de los Andes
           </p>
         </div>
 

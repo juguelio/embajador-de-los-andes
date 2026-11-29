@@ -17,10 +17,10 @@ export const MANUAL_PAYMENT_INSTRUCTIONS = [
   'Transferencia bancaria manual',
   'Banco: Banco Provincia Del Neuquén (BPN)',
   'CBU: 0970005510009746770016',
-  'Alias: clubhualas',
+  'Alias: clubembajador',
   'Cuenta: Cuenta Corriente 5-974677/1',
   'CUIT/CUIL: 30717495353',
-  'Concepto: Club Hualas - nombre de la actividad',
+  'Concepto: Club Embajador de los Andes - nombre de la actividad',
 ].join('\n');
 
 export type ManualPaymentReviewAction = 'uploaded' | 'approved' | 'rejected';

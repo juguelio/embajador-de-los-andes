@@ -10,7 +10,7 @@ export default function HomeHeading() {
         {t.home.welcome}
       </h1>
       <p className="mt-2 text-muted-foreground">
-        San Martín de los Andes · Patagonia Argentina ⛰️
+        San Martín de los Andes · Patagonia Argentina ⚽
       </p>
     </div>
   );

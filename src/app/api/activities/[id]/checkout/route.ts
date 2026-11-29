@@ -305,7 +305,8 @@ export async function GET(
         expires: true,
         expiration_date_to: preferenceExpiresAt.toISOString(),
         notification_url: notificationUrl,
-        statement_descriptor: process.env.MP_STATEMENT_DESCRIPTOR || 'HUALAS',
+        statement_descriptor:
+          process.env.MP_STATEMENT_DESCRIPTOR || 'EMBAJADOR',
         external_reference: externalReference,
         metadata: {
           activityId: activity.id,

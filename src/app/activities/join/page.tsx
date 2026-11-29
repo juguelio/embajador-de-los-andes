@@ -28,7 +28,7 @@ export default async function ActivityJoinIndexPage() {
       <section className="space-y-4">
         <div className="flex flex-col gap-3 rounded-[2rem] border bg-gradient-to-br from-primary/10 via-background to-muted/30 p-6 shadow-sm sm:p-8">
           <div className="flex flex-wrap items-center gap-2 text-xs font-semibold uppercase tracking-wide text-primary">
-            <span>Club Hualas</span>
+            <span>Club Embajador de los Andes</span>
             <span className="text-muted-foreground">/</span>
             <span>Inscripción</span>
           </div>

@@ -29,7 +29,7 @@ export default function SyncBanner() {
       const { ok } = await flushPendingMutations();
       await refreshCount();
       if (ok > 0) {
-        window.dispatchEvent(new CustomEvent('hualas-mutations-synced'));
+        window.dispatchEvent(new CustomEvent('embajador-mutations-synced'));
         setJustSynced(true);
         if (justSyncedTimer.current) clearTimeout(justSyncedTimer.current);
         justSyncedTimer.current = setTimeout(() => setJustSynced(false), 3000);
@@ -58,12 +58,12 @@ export default function SyncBanner() {
 
     window.addEventListener('online', onOnline);
     window.addEventListener('offline', onOffline);
-    window.addEventListener('hualas-mutation-queued', onQueued);
+    window.addEventListener('embajador-mutation-queued', onQueued);
 
     return () => {
       window.removeEventListener('online', onOnline);
       window.removeEventListener('offline', onOffline);
-      window.removeEventListener('hualas-mutation-queued', onQueued);
+      window.removeEventListener('embajador-mutation-queued', onQueued);
       if (justSyncedTimer.current) clearTimeout(justSyncedTimer.current);
     };
   }, [sync, refreshCount]);

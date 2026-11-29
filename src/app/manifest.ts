@@ -1,15 +1,21 @@
 import type { MetadataRoute } from 'next';
+import {
+  CLUB_COLORS,
+  CLUB_NAME,
+  CLUB_SHORT_NAME,
+  CLUB_TAGLINE,
+} from '@/lib/club-contact';
 
 export default function manifest(): MetadataRoute.Manifest {
   return {
-    name: 'Hualas Club',
-    short_name: 'Hualas',
-    description: 'Club de montaña en San Martín de los Andes, Patagonia',
+    name: CLUB_NAME,
+    short_name: CLUB_SHORT_NAME,
+    description: CLUB_TAGLINE,
     start_url: '/',
     scope: '/',
     display: 'standalone',
     background_color: '#ffffff',
-    theme_color: '#393f45',
+    theme_color: CLUB_COLORS.verdeProfundo,
     icons: [
       {
         src: '/favico.png',

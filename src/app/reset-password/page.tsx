@@ -55,7 +55,7 @@ export default function ResetPasswordPage() {
             Nueva contraseña
           </h1>
           <p className="text-sm leading-6 text-muted-foreground">
-            Elegí una contraseña nueva para volver a ingresar a Hualas.
+            Elegí una contraseña nueva para volver a ingresar a Embajador.
           </p>
         </div>
 

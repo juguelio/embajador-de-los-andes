@@ -1,6 +1,6 @@
-# Hualas Project Context
+# Embajador de los Andes — Project Context
 
-Hualas is a full-stack club management system for Club Hualas, a mountain/outdoor club in San Martin de los Andes, Patagonia.
+Embajador de los Andes is a full-stack club management system for Club Embajador de los Andes, a youth football (soccer) club in San Martín de los Andes, Neuquén, Patagonia. The club trains at Predio Deportivo COTESMA and its guiding principle is personal improvement (superación personal), never a public player ranking.
 
 ## Purpose
 
@@ -98,9 +98,9 @@ Database integrity notes:
 ## Product Rules
 
 - This is not a rental platform.
-- Treat Hualas as a club/member/activity administration system.
+- Treat Embajador de los Andes as a club/member/activity administration system for a youth football club.
 - Prefer admin-first UX: clear tables, forms, status labels, and direct workflows.
-- Public pages should feel local, outdoor, Patagonia/mountain oriented.
+- Public pages should feel local and football oriented. Brand identity is centralised in `src/lib/club-contact.ts`; never hardcode name, contact data or palette.
 - Keep Spanish user-facing text natural for Argentina.
 - Keep code, variable names, and component names in English.
 - Avoid browser `alert()`; use inline states, toasts, dialogs, or proper UI feedback.

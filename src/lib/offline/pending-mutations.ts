@@ -7,7 +7,7 @@ export type PendingMutation = {
   createdAt: number;
 };
 
-const DB_NAME = 'hualas-offline';
+const DB_NAME = 'embajador-offline';
 const STORE = 'pending-mutations';
 const VERSION = 1;
 
@@ -56,7 +56,7 @@ export async function enqueueMutation(
       store.add(item);
     }
     tx.oncomplete = () => {
-      window.dispatchEvent(new CustomEvent('hualas-mutation-queued'));
+      window.dispatchEvent(new CustomEvent('embajador-mutation-queued'));
       resolve(item.id);
     };
     tx.onerror = () => reject(tx.error);

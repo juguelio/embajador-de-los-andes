@@ -18,17 +18,17 @@ export default async function FAQPage() {
 
   const sections = [
     {
-      title: '🏔️ Sobre el Club Hualas',
+      title: '⚽ Sobre el Club Embajador de los Andes',
       faqs: [
         {
-          question: '¿Quién es Club Hualas?',
+          question: '¿Quién es Club Embajador de los Andes?',
           answer:
-            'Somos un club de montaña ubicado en San Martín de los Andes, Neuquén, Patagonia. Nos especializamos en actividades de escalada, trekking y programas especiales para infancias en los Andes neuquinos.',
+            'Somos un club de fútbol infantil y juvenil de San Martín de los Andes, Neuquén, Patagonia. Formamos jugadoras y jugadores desde las categorías formativas, con un principio claro: superación personal, sin ranking público.',
         },
         {
           question: '¿Cuáles son nuestras principales actividades?',
           answer:
-            'Ofrecemos: expediciones y travesías en montaña para todos los niveles, cursos y salidas de escalada en roca con instructores certificados, y actividades especiales diseñadas para niñas, niños y adolescentes.',
+            'Entrenamientos por categoría, evaluaciones físicas y técnicas con seguimiento individual (T0, T1, T2), y competencia en liga. El club trabaja en el Predio Deportivo COTESMA, en San Martín de los Andes.',
         },
       ],
     },
@@ -361,8 +361,8 @@ Por seguridad, el club puede validar tu identidad antes de completar el cambio.`
             Preguntas Frecuentes
           </h1>
           <p className="text-white/90 font-body">
-            Todo lo que necesitas saber sobre Club Hualas y cómo funciona
-            nuestra plataforma
+            Todo lo que necesitas saber sobre Club Embajador de los Andes y cómo
+            funciona nuestra plataforma
           </p>
         </div>
       </section>

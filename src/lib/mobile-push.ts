@@ -158,7 +158,7 @@ async function sendToDevice(
       },
       sound: 'default',
     },
-    hualas: {
+    embajador: {
       type: payload.type,
       url: payload.url ?? null,
       data: payload.data ?? null,

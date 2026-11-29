@@ -6,22 +6,28 @@
 
 @layer base {
   :root {
-    /* Design tokens — Club Hualas Patagónico */
+    /* Design tokens — Club Embajador de los Andes
+       Paleta oficial: #0A4A2A verde profundo · #F3FB1A amarillo ·
+       #F2203F rojo · #08CC62 verde escudo.
+       Contraste medido sobre blanco: verde profundo 10.37:1 · rojo 4.16:1 ·
+       verde escudo 2.14:1 · amarillo 1.13:1.
+       REGLA: el amarillo y el verde escudo NO se usan como color de texto ni
+       como fondo de texto — sólo acento decorativo, bordes y detalles. */
     --background: 0 0% 100%; /* #FFFFFF white */
-    --foreground: 89 18% 11%; /* #1C2117 ink */
-    --card: 45 67% 99%; /* #FDFCF9 white */
-    --card-foreground: 89 18% 11%;
-    --primary: 168 47% 51%; /* #49BDA6 teal club color */
+    --foreground: 90 18% 11%; /* #1C2117 ink */
+    --card: 90 30% 99%; /* blanco con tinte verde mínimo */
+    --card-foreground: 90 18% 11%;
+    --primary: 150 76% 16%; /* #0A4A2A verde profundo */
     --primary-foreground: 0 0% 98%;
-    --muted: 100 15% 91%; /* #E8EDE6 mist */
-    --muted-foreground: 60 5% 52%; /* #8A8A7F stone */
-    --border: 168 35% 75%; /* teal-based delicate borders */
-    --accent: 168 47% 51%; /* #49BDA6 teal club color */
+    --muted: 120 12% 92%; /* mist verde */
+    --muted-foreground: 90 6% 42%; /* stone */
+    --border: 150 24% 82%; /* bordes con tinte verde */
+    --accent: 150 76% 22%; /* verde profundo realzado (hover) */
     --accent-foreground: 0 0% 98%;
-    --link: 39 100% 50%; /* #ff9900 orange */
-    --destructive: 0 70% 48%;
+    --link: 351 89% 54%; /* #F2203F rojo (4.16:1) */
+    --destructive: 351 89% 54%; /* #F2203F rojo */
     --destructive-foreground: 0 0% 98%;
-    --success: 160 55% 34%;
+    --success: 148 92% 42%; /* #08CC62 verde escudo — decorativo */
     --radius: 0.5rem;
 
     /* Typography */

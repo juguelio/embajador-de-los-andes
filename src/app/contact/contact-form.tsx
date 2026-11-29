@@ -3,7 +3,7 @@
 import { useState } from 'react';
 import { Button } from '@/components/ui/button';
 import { Form } from '@/components/ui/form';
-import { CLUB_CONTACT_EMAIL } from '@/lib/club-contact';
+import { CLUB_CONTACT_EMAIL, CLUB_NAME } from '@/lib/club-contact';
 
 export default function ContactForm() {
   const [name, setName] = useState('');
@@ -15,6 +15,23 @@ export default function ContactForm() {
   const inputClass =
     'w-full rounded-lg border bg-white px-3 py-2 text-sm placeholder:text-muted-foreground focus:outline-none focus:ring-2 focus:ring-primary font-body';
 
+  // Sin email confirmado no se puede preparar un mailto: válido.
+  // Se avisa en pantalla en vez de abrir un cliente de correo sin destinatario.
+  if (!CLUB_CONTACT_EMAIL) {
+    return (
+      <div className="flex flex-col items-center justify-center h-full text-center py-12 space-y-3">
+        <div className="text-4xl">📮</div>
+        <h3 className="font-heading text-xl font-semibold">
+          Canal de contacto en preparación
+        </h3>
+        <p className="text-sm text-muted-foreground font-body">
+          {CLUB_NAME} todavía no publicó su correo oficial en la app. Cuando el
+          club lo confirme, este formulario queda habilitado automáticamente.
+        </p>
+      </div>
+    );
+  }
+
   async function submit(e: React.FormEvent) {
     e.preventDefault();
     if (!email.includes('@')) {
@@ -22,7 +39,7 @@ export default function ContactForm() {
       return;
     }
 
-    const subject = encodeURIComponent(`Consulta web de ${name || 'Hualas'}`);
+    const subject = encodeURIComponent(`Consulta web de ${name || CLUB_NAME}`);
     const body = encodeURIComponent(
       [
         `Nombre: ${name}`,

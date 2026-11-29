@@ -44,7 +44,7 @@ function buildSession(overrides: Partial<Session['user']> = {}): Session {
       role: 'MEMBER',
       activeRole: 'MEMBER',
       roles: ['MEMBER'],
-      email: 'socio@hualas.test',
+      email: 'socio@embajador.test',
       ...overrides,
     },
   };

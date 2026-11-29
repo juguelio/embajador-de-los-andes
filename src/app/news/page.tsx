@@ -143,7 +143,7 @@ export default async function NewsPage() {
     <main className="mx-auto max-w-5xl space-y-6 px-4 py-8">
       <header className="space-y-2">
         <p className="text-sm font-semibold uppercase tracking-wide text-primary">
-          Club Hualas
+          Club Embajador de los Andes
         </p>
         <h1 className="text-3xl font-bold tracking-tight">Noticias</h1>
         <p className="max-w-2xl text-muted-foreground">

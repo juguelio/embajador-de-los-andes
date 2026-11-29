@@ -1,6 +1,10 @@
-# Hualas
+# Embajador de los Andes
 
-Full-stack application for Club Hualas built with Next.js 14, Prisma and PostgreSQL.
+Full-stack application for Club Embajador de los Andes (youth football club, San Martín de los Andes) built with Next.js 14, Prisma and PostgreSQL.
+
+Brand identity (name, contact data, palette) lives in `src/lib/club-contact.ts` and `src/app/globals.css`. Contact values may be `null` = pending club confirmation; consumers must render conditionally.
+
+For agent-facing conventions see `docs/00-contexto-agentes.md`.
 
 ## Development
 
@@ -58,7 +62,7 @@ the exact command and reason in the final response.
 - `MP_ENVIRONMENT=testing` usa `MP_PUBLIC_KEY` y `MP_ACCESS_TOKEN`.
 - `MP_ENVIRONMENT=production` usa `MERCADOPAGO_PUBLIC_KEY` y `MERCADOPAGO_ACCESS_TOKEN`.
 - Webhooks: `MP_WEBHOOK_SECRET` para testing y `MERCADOPAGO_WEBHOOK_SECRET` para production. Usar la clave secreta generada en Mercado Pago > Tus integraciones > Webhooks.
-- `APP_BASE_URL` debe apuntar al origen canónico público de la app, por ejemplo `https://hualas.vercel.app`. Mercado Pago usa este valor para construir URLs en vez de confiar en el `Host` del request.
+- `APP_BASE_URL` debe apuntar al origen canónico público de la app (por ejemplo `http://localhost:3100` en desarrollo; el dominio de producción queda pendiente de definir). Mercado Pago usa este valor para construir URLs en vez de confiar en el `Host` del request.
 - `MP_RETURN_URL_BASE` permite separar la base de retorno si hace falta; `MP_NOTIFICATION_URL` permite fijar un webhook absoluto. Si no se configuran, se usa `APP_BASE_URL`.
 
 ### Opciones de Checkout Pro

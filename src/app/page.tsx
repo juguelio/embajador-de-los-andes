@@ -186,9 +186,6 @@ async function getMemberHomeSummary(userId: string) {
 const mapEmbedUrl =
   'https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d47685.15!2d-71.3586!3d-40.1569!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x9610be21a87b3b29%3A0x3f3d5fc3f3da0c0!2sSan%20Mart%C3%ADn%20de%20los%20Andes%2C%20Neuqu%C3%A9n!5e0!3m2!1ses!2sar!4v1';
 
-const documentaryYoutubeId = 'r2-qBpH6FHg';
-const documentaryYoutubeEmbedUrl = `https://www.youtube-nocookie.com/embed/${documentaryYoutubeId}`;
-const documentaryPageUrl = '/habitantes-de-la-tierra';
 export default async function Home() {
   let activities: Awaited<
     ReturnType<typeof listActivitiesWithParticipantCount>
@@ -241,7 +238,7 @@ export default async function Home() {
       name: activity.name,
       description:
         summarizeText(activity.description ?? '', 210) ||
-        'Una propuesta del Club Hualas para compartir montaña, aprendizaje y vida al aire libre.',
+        'Una propuesta del Club Embajador de los Andes para entrenar, aprender y crecer jugando al fútbol.',
       dateLabel:
         activity.date && activity.endDate
           ? formatDateRange(activity.date, activity.endDate)
@@ -298,7 +295,7 @@ export default async function Home() {
           <div className="mx-auto max-w-5xl space-y-8">
             <div className="max-w-3xl space-y-4">
               <p className="text-sm font-semibold uppercase tracking-wide text-primary">
-                Profesor Hualas
+                Profesor Embajador
               </p>
               <h1 className="font-heading text-4xl font-semibold leading-tight sm:text-5xl">
                 Tu espacio de trabajo
@@ -338,7 +335,7 @@ export default async function Home() {
           <div className="mx-auto max-w-5xl space-y-8">
             <div className="max-w-3xl space-y-3">
               <p className="text-sm font-semibold uppercase tracking-wide text-primary">
-                Club Hualas
+                Club Embajador de los Andes
               </p>
               <h1 className="font-heading text-4xl font-semibold leading-tight sm:text-5xl">
                 Tu espacio familiar
@@ -462,17 +459,16 @@ export default async function Home() {
           <div className="mx-auto grid max-w-5xl gap-8 lg:grid-cols-[1.25fr_0.75fr] lg:items-center">
             <div className="space-y-4">
               <p className="text-sm font-semibold uppercase tracking-wide text-primary">
-                Club Hualas
+                Club Embajador de los Andes
               </p>
               <h1 className="font-heading text-4xl font-semibold leading-tight sm:text-5xl">
                 Quiénes somos
               </h1>
               <p className="max-w-3xl text-lg leading-8 text-muted-foreground">
-                Somos un club de San Martín de los Andes que acompaña a
-                familias, chicos y adultos en actividades de montaña, naturaleza
-                y vida comunitaria. Organizamos propuestas deportivas y
-                recreativas con profesores, salidas planificadas y un fuerte
-                espíritu local.
+                Somos un club de fútbol infantil y juvenil de San Martín de los
+                Andes. Acompañamos a jugadoras y jugadores en su formación
+                deportiva con cuerpo técnico, planificación por categorías y un
+                principio claro: superación personal, sin ranking público.
               </p>
             </div>
 
@@ -596,51 +592,6 @@ export default async function Home() {
         </section>
       )}
 
-      {/* Documental */}
-      <section className="border-t bg-gradient-to-br from-primary/10 via-background to-muted/40 px-4 py-14">
-        <div className="mx-auto grid max-w-5xl gap-8 lg:grid-cols-[1.05fr_0.95fr] lg:items-center">
-          <div className="space-y-5">
-            <div>
-              <p className="text-sm font-semibold uppercase tracking-wide text-primary">
-                Proyecto audiovisual
-              </p>
-              <h2 className="mt-2 font-heading text-3xl font-semibold sm:text-4xl">
-                Pequeños habitantes de la tierra
-              </h2>
-            </div>
-            <p className="text-base leading-7 text-muted-foreground">
-              Un documental del Club Hualas que invita a mirar la naturaleza con
-              ojos curiosos: las infancias, el territorio y la vida pequeña que
-              sostiene los paisajes de nuestra Patagonia.
-            </p>
-            <p className="text-base leading-7 text-muted-foreground">
-              La propuesta acompaña el trabajo educativo del club y comparte una
-              experiencia sensible para descubrir, cuidar y valorar el ambiente
-              que habitamos.
-            </p>
-            <div className="flex flex-wrap gap-3">
-              <Link
-                href={documentaryPageUrl}
-                className="inline-flex rounded-md bg-primary px-4 py-2.5 text-sm font-semibold text-primary-foreground transition hover:bg-primary/90"
-              >
-                Ver más
-              </Link>
-            </div>
-          </div>
-
-          <div className="overflow-hidden rounded-xl border bg-black shadow-sm">
-            <iframe
-              title="Trailer de Pequeños habitantes de la tierra"
-              src={documentaryYoutubeEmbedUrl}
-              className="aspect-video w-full"
-              allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share"
-              allowFullScreen
-              loading="lazy"
-            />
-          </div>
-        </div>
-      </section>
-
       {!isProfessorSession && (
         <section className="border-t bg-muted/25 px-4 py-14">
           <div className="mx-auto grid max-w-5xl gap-8 lg:grid-cols-[0.85fr_1.15fr] lg:items-stretch">
@@ -652,10 +603,9 @@ export default async function Home() {
                 En San Martín de los Andes
               </h2>
               <p className="mt-4 text-base leading-7 text-muted-foreground">
-                Hualas nace y se mueve entre la ciudad, los cerros y los
-                espacios de encuentro de la comunidad. Nuestra actividad tiene
-                base en San Martín de los Andes, Neuquén, en plena Patagonia
-                argentina.
+                El club trabaja en el Predio Deportivo COTESMA, en San Martín de
+                los Andes, Neuquén, en plena Patagonia argentina. Ahí se
+                entrenan todas las categorías formativas.
               </p>
 
               <div className="mt-6 space-y-3 text-sm">

@@ -164,7 +164,7 @@ export default function ManualPaymentForm({
       setFile(null);
       setNote('');
       if (body.redirectUrl) {
-        window.localStorage?.removeItem('hualas-activity-cart');
+        window.localStorage?.removeItem('embajador-activity-cart');
         router.push(body.redirectUrl);
       }
     } catch (submitError) {

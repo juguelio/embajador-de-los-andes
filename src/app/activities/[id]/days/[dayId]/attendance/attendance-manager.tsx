@@ -39,9 +39,9 @@ export default function AttendanceManager({
 
   useEffect(() => {
     const onSynced = () => setPendingIds(new Set());
-    window.addEventListener('hualas-mutations-synced', onSynced);
+    window.addEventListener('embajador-mutations-synced', onSynced);
     return () =>
-      window.removeEventListener('hualas-mutations-synced', onSynced);
+      window.removeEventListener('embajador-mutations-synced', onSynced);
   }, []);
 
   async function update(participantId: string, status: AttendanceStatus) {

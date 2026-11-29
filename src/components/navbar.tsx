@@ -205,14 +205,14 @@ export default function Navbar() {
         >
           <Image
             src={logoUrl}
-            alt="Hualas Club logo"
+            alt="Embajador de los Andes logo"
             width={36}
             height={36}
             unoptimized
             className="rounded-full"
           />
           <span className="font-semibold tracking-tight">
-            Hualas Patagónico
+            Embajador de los Andes
           </span>
         </Link>
 

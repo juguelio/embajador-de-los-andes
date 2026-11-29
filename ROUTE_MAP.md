@@ -1,4 +1,4 @@
-# Hualas Route Map
+# Embajador de los Andes — Route Map
 
 This file maps the current Next.js App Router surface.
 
@@ -16,15 +16,11 @@ route, update this file in the same change.
 - `/` -> `src/app/page.tsx`
   - Public home. Shows public content plus role-aware member/professor context
     when logged in.
-- `/android` -> `src/app/android/page.tsx`
-  - Android APK download page. Static APK: `public/downloads/hualas-mobile.apk`.
 - `/contact` -> `src/app/contact/page.tsx`
   - Related component: `src/app/contact/contact-form.tsx`.
 - `/public-activities` -> `src/app/public-activities/page.tsx`
   - Public activity catalog with Instagram-style cards, search, and direct
     links into each activity's public detail/join flow.
-- `/habitantes-de-la-tierra` -> `src/app/habitantes-de-la-tierra/page.tsx`
-  - Public visual story page for `Pequeños habitantes de la tierra`.
   - Uses the local PDF asset
     `public/documentos/pequenos-habitantes-de-la-tierra.pdf` and the
     client-side book viewer in
@@ -32,8 +28,6 @@ route, update this file in the same change.
   - The viewer renders one page at a time, loads all PDF pages into its cache
     when the document opens, and lets visitors click the right or left half of
     the page to advance or go back.
-- `/documental-pequenos-habitantes` -> `src/app/documental-pequenos-habitantes/page.tsx`
-  - Permanent redirect to `/habitantes-de-la-tierra` for older links.
 - `/faq` -> `src/app/faq/page.tsx`
   - Public/help page with role, activity, and payment flow guidance.
 - `/privacy-policy` -> `src/app/privacy-policy/page.tsx`

@@ -61,9 +61,15 @@ export default function ForgotPasswordPage() {
             Recuperar contraseña
           </h1>
           <p className="text-sm leading-6 text-muted-foreground">
-            Ingresá el email de tu cuenta. Si necesitás ayuda, escribinos por
-            WhatsApp al {CLUB_WHATSAPP_DISPLAY} o por mail a{' '}
-            {CLUB_CONTACT_EMAIL}.
+            Ingresá el email de tu cuenta.
+            {CLUB_WHATSAPP_DISPLAY || CLUB_CONTACT_EMAIL
+              ? ' Si necesitás ayuda, escribinos'
+              : ' Si necesitás ayuda, contactá al cuerpo técnico del club.'}
+            {CLUB_WHATSAPP_DISPLAY
+              ? ` por WhatsApp al ${CLUB_WHATSAPP_DISPLAY}`
+              : ''}
+            {CLUB_WHATSAPP_DISPLAY && CLUB_CONTACT_EMAIL ? ' o' : ''}
+            {CLUB_CONTACT_EMAIL ? ` por mail a ${CLUB_CONTACT_EMAIL}` : ''}.
           </p>
         </div>
 
@@ -89,22 +95,28 @@ export default function ForgotPasswordPage() {
                   Por seguridad, el club confirma la recuperación por contacto
                   directo.
                 </p>
-                <div className="flex flex-wrap gap-3">
-                  <a
-                    href={CLUB_WHATSAPP_URL}
-                    target="_blank"
-                    rel="noopener noreferrer"
-                    className="font-medium text-primary hover:underline"
-                  >
-                    WhatsApp
-                  </a>
-                  <a
-                    href={`mailto:${CLUB_CONTACT_EMAIL}`}
-                    className="font-medium text-primary hover:underline"
-                  >
-                    Email
-                  </a>
-                </div>
+                {CLUB_WHATSAPP_URL || CLUB_CONTACT_EMAIL ? (
+                  <div className="flex flex-wrap gap-3">
+                    {CLUB_WHATSAPP_URL ? (
+                      <a
+                        href={CLUB_WHATSAPP_URL}
+                        target="_blank"
+                        rel="noopener noreferrer"
+                        className="font-medium text-primary hover:underline"
+                      >
+                        WhatsApp
+                      </a>
+                    ) : null}
+                    {CLUB_CONTACT_EMAIL ? (
+                      <a
+                        href={`mailto:${CLUB_CONTACT_EMAIL}`}
+                        className="font-medium text-primary hover:underline"
+                      >
+                        Email
+                      </a>
+                    ) : null}
+                  </div>
+                ) : null}
                 {resetUrl && (
                   <Link
                     href={resetUrl}

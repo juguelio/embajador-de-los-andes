@@ -222,7 +222,7 @@ export async function syncMercadoPagoApprovedPayment(input: {
       id: user.id,
       name: user.name ?? null,
       lastName: user.lastName ?? null,
-      email: user.email?.trim() || 'sin-email@hualas.local',
+      email: user.email?.trim() || 'sin-email@embajador.local',
       phone: user.phone ?? null,
     });
 

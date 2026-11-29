@@ -116,7 +116,7 @@ export default function PushManager() {
           <p className="text-sm font-semibold">Activá PushAlert</p>
           <p className="text-sm text-muted-foreground">
             Cuando el navegador te muestre el permiso, aceptalo para recibir las
-            notificaciones de Hualas.
+            notificaciones de Embajador.
           </p>
           <div className="flex justify-end gap-2">
             <button

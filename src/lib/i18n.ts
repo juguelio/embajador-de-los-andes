@@ -19,7 +19,7 @@ export const translations = {
       logout: 'Salir',
     },
     home: {
-      welcome: 'Bienvenido a Club Hualas',
+      welcome: 'Bienvenido a Club Embajador de los Andes',
     },
     actions: {
       view: 'Ver',
@@ -58,7 +58,7 @@ export const translations = {
       logout: 'Sair',
     },
     home: {
-      welcome: 'Bem-vindo ao Club Hualas',
+      welcome: 'Bem-vindo ao Club Embajador de los Andes',
     },
     actions: {
       view: 'Ver',
@@ -97,7 +97,7 @@ export const translations = {
       logout: 'Logout',
     },
     home: {
-      welcome: 'Welcome to Club Hualas',
+      welcome: 'Welcome to Club Embajador de los Andes',
     },
     actions: {
       view: 'View',
@@ -136,7 +136,7 @@ export const translations = {
       logout: 'Déconnexion',
     },
     home: {
-      welcome: 'Bienvenue au Club Hualas',
+      welcome: 'Bienvenue au Club Embajador de los Andes',
     },
     actions: {
       view: 'Voir',

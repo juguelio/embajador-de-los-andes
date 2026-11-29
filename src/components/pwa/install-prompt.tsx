@@ -10,7 +10,7 @@ type BeforeInstallPromptEvent = Event & {
   userChoice: Promise<{ outcome: 'accepted' | 'dismissed'; platform?: string }>;
 };
 
-const DISMISSED_KEY = 'hualasInstallPromptDismissedAt';
+const DISMISSED_KEY = 'embajadorInstallPromptDismissedAt';
 const SEVEN_DAYS_MS = 7 * 24 * 60 * 60 * 1000;
 
 export default function InstallPrompt() {
@@ -131,7 +131,7 @@ export default function InstallPrompt() {
               <div className="flex items-start justify-between gap-3">
                 <div>
                   <h2 className="text-sm font-semibold text-foreground">
-                    Instalá Hualas para recibir notificaciones
+                    Instalá Embajador para recibir notificaciones
                   </h2>
                   <p className="mt-1 text-sm text-muted-foreground">
                     Agregá la app a tu dispositivo para que los avisos lleguen

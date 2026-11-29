@@ -12,4 +12,4 @@ export type ActivityCartItem = {
   activityDayLabel?: string;
 };
 
-export const ACTIVITY_CART_STORAGE_KEY = 'hualas-activity-cart';
+export const ACTIVITY_CART_STORAGE_KEY = 'embajador-activity-cart';

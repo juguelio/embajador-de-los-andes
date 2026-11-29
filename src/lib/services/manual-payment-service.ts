@@ -487,7 +487,7 @@ export async function createManualPaymentCheckout(input: {
         id: input.user.id,
         name: input.user.name ?? null,
         lastName: input.user.lastName ?? null,
-        email: input.user.email?.trim() || 'sin-email@hualas.local',
+        email: input.user.email?.trim() || 'sin-email@embajador.local',
         phone: null,
       });
     const payment = await prisma.$transaction(
@@ -508,7 +508,7 @@ export async function createManualPaymentCheckout(input: {
               input.user.email?.trim() ||
               'Sin nombre',
             responsibleEmail:
-              input.user.email?.trim() || 'sin-email@hualas.local',
+              input.user.email?.trim() || 'sin-email@embajador.local',
             periodMonth: period.month,
             periodYear: period.year,
             status: 'PENDING_PAYMENT',

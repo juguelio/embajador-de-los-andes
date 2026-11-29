@@ -59,7 +59,7 @@ export function buildPublicActivityCards(
       name: activity.name,
       description:
         activity.description?.trim() ||
-        'Una propuesta del Club Hualas para compartir montaña, comunidad y movimiento al aire libre.',
+        'Una propuesta del Club Embajador de los Andes para entrenar, aprender y crecer jugando al fútbol.',
       dateLabel: formatDateRange(activity.date, activity.endDate),
       statusLabel: getActivityStatusLabel(activity),
       typeLabel:

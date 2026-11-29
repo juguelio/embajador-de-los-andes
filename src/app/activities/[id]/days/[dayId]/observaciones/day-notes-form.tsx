@@ -37,9 +37,9 @@ function NoteCard({
     const onSynced = () => {
       if (savedLocally) setSavedLocally(false);
     };
-    window.addEventListener('hualas-mutations-synced', onSynced);
+    window.addEventListener('embajador-mutations-synced', onSynced);
     return () =>
-      window.removeEventListener('hualas-mutations-synced', onSynced);
+      window.removeEventListener('embajador-mutations-synced', onSynced);
   }, [savedLocally]);
 
   async function handleSave() {

@@ -57,7 +57,7 @@ export default function LoginPage() {
         <div className="mb-6 text-center">
           <h1 className="text-2xl font-bold tracking-tight">{t.signIn}</h1>
           <p className="mt-1 text-sm text-muted-foreground">
-            Ingresá a tu cuenta de Hualas
+            Ingresá a tu cuenta de Embajador
           </p>
         </div>
 

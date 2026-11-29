@@ -63,9 +63,9 @@ export default function DayParticipantContactCard({
 
   useEffect(() => {
     const onSynced = () => setSavedLocally(false);
-    window.addEventListener('hualas-mutations-synced', onSynced);
+    window.addEventListener('embajador-mutations-synced', onSynced);
     return () =>
-      window.removeEventListener('hualas-mutations-synced', onSynced);
+      window.removeEventListener('embajador-mutations-synced', onSynced);
   }, []);
 
   async function saveReport() {

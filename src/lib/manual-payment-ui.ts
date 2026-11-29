@@ -9,10 +9,10 @@ export const MANUAL_PAYMENT_ACCEPTED_MIME_TYPES = [
 export const MANUAL_PAYMENT_BANK_DETAILS = {
   bankName: 'Banco Provincia Del Neuquén (BPN)',
   cbu: '0970005510009746770016',
-  alias: 'clubhualas',
+  alias: 'clubembajador',
   account: 'Cuenta Corriente 5-974677/1',
   cuit: '30717495353',
-  concept: 'Club Hualas - nombre de la actividad',
+  concept: 'Club Embajador de los Andes - nombre de la actividad',
 } as const;
 
 export const MANUAL_PAYMENT_INSTRUCTIONS = [

@@ -1,33 +1,40 @@
 export default function PrivacyPolicyPage() {
   return (
     <main className="mx-auto max-w-4xl px-6 py-12 prose prose-neutral dark:prose-invert">
-      <h1>Política de Privacidad de Hualas</h1>
+      <h1>Política de Privacidad de Embajador de los Andes</h1>
 
       <p>
         <strong>Última actualización:</strong> 7 de mayo de 2026
       </p>
 
       <p>
-        Hualas es una aplicación del club de montaña Hualas, con sede en San
-        Martín de los Andes, Neuquén, Argentina. Esta Política de Privacidad
-        explica cómo recopilamos, usamos, almacenamos y protegemos la
-        información de socios, profesores, alumnos y familias que utilizan la
+        Embajador de los Andes es la aplicación del club de fútbol infantil y
+        juvenil Embajador de los Andes, con sede en San Martín de los Andes,
+        Neuquén, Argentina. Esta Política de Privacidad explica cómo
+        recopilamos, usamos, almacenamos y protegemos la información de
+        jugadores, familias, cuerpo técnico y colaboradores que utilizan la
         aplicación y los servicios digitales del club.
       </p>
 
       <h2>1. Responsable</h2>
       <p>
-        El responsable del tratamiento de los datos es Hualas Club de Montaña.
+        El responsable del tratamiento de los datos es{' '}
+        <strong>[PENDIENTE DE CONFIRMACIÓN POR EL CLUB]</strong>.
       </p>
 
-      <p>Sitio web: https://hualas.vercel.app</p>
+      <p>
+        Razón social, CUIT y domicilio legal:{' '}
+        <strong>[PENDIENTE DE CONFIRMACIÓN POR EL CLUB]</strong>.
+      </p>
 
       <h2>2. Información que podemos recopilar</h2>
       <ul>
         <li>Nombre y apellido.</li>
         <li>Email.</li>
-        <li>Teléfono.</li>
-        <li>Datos de alumnos y grupos.</li>
+        <li>Teléfono de contacto familiar.</li>
+        <li>Documento de identidad y fecha de nacimiento.</li>
+        <li>Datos deportivos: categoría, puesto, evaluaciones físicas.</li>
+        <li>Datos de salud necesarios para la práctica deportiva.</li>
         <li>Asistencia y actividades.</li>
         <li>Pagos y comprobantes.</li>
         <li>Mensajes y comunicaciones.</li>
@@ -37,7 +44,7 @@ export default function PrivacyPolicyPage() {
 
       <h2>3. Cómo usamos la información</h2>
       <ul>
-        <li>Administrar socios, profesores y alumnos.</li>
+        <li>Administrar jugadores, familias y cuerpo técnico.</li>
         <li>Gestionar actividades y asistencia.</li>
         <li>Registrar pagos e inscripciones.</li>
         <li>Enviar notificaciones importantes del club.</li>
@@ -46,14 +53,15 @@ export default function PrivacyPolicyPage() {
 
       <h2>4. Datos de menores</h2>
       <p>
-        La aplicación puede contener información de alumnos menores de edad
-        únicamente para la administración de actividades, grupos, asistencia y
-        comunicación con adultos responsables.
+        La aplicación puede contener información de jugadores menores de edad
+        únicamente para la administración de actividades, grupos, asistencia,
+        seguimiento deportivo y comunicación con adultos responsables. El acceso
+        a los datos sensibles está restringido al cuerpo técnico autorizado.
       </p>
 
       <h2>5. Pagos</h2>
       <p>
-        Hualas puede registrar pagos, estados de deuda y comprobantes de
+        El club puede registrar pagos, estados de deuda y comprobantes de
         transferencia. La app no almacena datos completos de tarjetas de
         crédito.
       </p>
@@ -61,7 +69,7 @@ export default function PrivacyPolicyPage() {
       <h2>6. Notificaciones push</h2>
       <p>
         La app puede solicitar permiso para enviar notificaciones relacionadas
-        con actividades, pagos, clases y novedades del club.
+        con actividades, pagos, entrenamientos y novedades del club.
       </p>
 
       <h2>7. Compartición de datos</h2>
@@ -85,9 +93,13 @@ export default function PrivacyPolicyPage() {
 
       <h2>10. Contacto</h2>
       <p>
-        Hualas Club de Montaña
+        Embajador de los Andes
         <br />
         San Martín de los Andes, Neuquén, Argentina
+      </p>
+      <p>
+        Contacto oficial:{' '}
+        <strong>[PENDIENTE DE CONFIRMACIÓN POR EL CLUB]</strong>
       </p>
     </main>
   );
