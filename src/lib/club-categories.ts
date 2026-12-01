@@ -4,10 +4,16 @@
  * El club tiene DOS deportes (fútbol y escalada) y en fútbol compite en DOS
  * ligas: LIFUSMA (San Martín de los Andes) y LIFUNE (Neuquén provincial).
  *
- * Estructura confirmada por el club (2026-11-30): cada categoría numerada se
- * divide en primer y segundo año, y LIFUNE no nombra por número sino por
- * ventanas de dos años que cruzan el segundo año de una categoría con el
- * primer año de la siguiente.
+ * Hay que separar dos conceptos que NO son lo mismo:
+ *
+ * 1. CATEGORÍA DEL CLUB — siempre la numerada (10ma → 5ta), y se divide en
+ *    primer y segundo año.
+ * 2. VENTANA DE LIGA — sólo existe en LIFUNE, y es un CRUCE de dos años: el
+ *    segundo año de una categoría con el primer año de la siguiente.
+ *
+ * LIFUNE arranca con los chicos más grandes. Las categorías y años por debajo
+ * de `LIFUNE_FIRST_DIVISION_YEAR` NO compiten en LIFUNE y NO tienen cruce:
+ * cada una es su propio equipo.
  *
  * Regla del proyecto: lo que no está confirmado va en `null` con comentario.
  * Nunca inventar edades, años de nacimiento ni equivalencias.
@@ -41,7 +47,16 @@ export interface DivisionYearRef {
 }
 
 /**
- * Composición confirmada de cada ventana LIFUNE.
+ * La primera categoría+año con ventana LIFUNE: 8va segundo año (pre décima).
+ * Todo lo más chico que esto juega sin cruce, fuera de LIFUNE.
+ */
+export const LIFUNE_FIRST_DIVISION_YEAR: DivisionYearRef = {
+  division: '8va',
+  year: 2,
+};
+
+/**
+ * Composición confirmada de cada ventana LIFUNE (cruce de dos años).
  *
  * Nota: sub 15 absorbe tres años (6ta 2° + 5ta 1° + 5ta 2°). Es lo que informó
  * el club; si en algún momento se define una sub 17, esto cambia.
@@ -66,19 +81,11 @@ export const LIFUNE_BRACKETS: Record<
 };
 
 /**
- * Categorías que todavía NO tienen ventana LIFUNE confirmada.
+ * Devuelve la ventana LIFUNE de una categoría + año.
  *
- * 10ma y 9na existen en el club, pero no se informó a qué ventana
- * corresponden ni si juegan LIFUNE. `null` = hueco declarado, no "sin liga".
- */
-export const DIVISIONS_WITHOUT_CONFIRMED_BRACKET: readonly Division[] = [
-  '10ma',
-  '9na',
-];
-
-/**
- * Devuelve la ventana LIFUNE de una categoría + año, o `null` si no está
- * confirmada. No adivina: 10ma y 9na devuelven `null` a propósito.
+ * `null` NO significa "pendiente": significa que esa categoría+año **no
+ * compite en LIFUNE** (es más chica que 8va 2° y juega sin cruce). Los huecos
+ * de información están marcados aparte, en `getDivisionYears`.
  */
 export function getLifuneBracket(
   division: Division,
@@ -92,17 +99,22 @@ export function getLifuneBracket(
   return null;
 }
 
+/** ¿Esa categoría+año compite en LIFUNE? */
+export function playsLifune(division: Division, year: DivisionYear): boolean {
+  return getLifuneBracket(division, year) !== null;
+}
+
 /**
  * Años en que se divide cada categoría.
  *
- * Confirmado que las categorías involucradas en las ventanas LIFUNE (8va a 5ta)
- * tienen primer y segundo año. Para 10ma y 9na no se informó la subdivisión:
- * se dejan como `null` en vez de asumir que también se dividen.
+ * Confirmado que 8va a 5ta tienen primer y segundo año (de ahí salen los
+ * cruces de LIFUNE). Para 10ma y 9na NO se informó la subdivisión: se devuelve
+ * `null` en vez de asumir. Ese `null` sí es un hueco a confirmar.
  */
 export function getDivisionYears(
   division: Division
 ): readonly DivisionYear[] | null {
-  if (DIVISIONS_WITHOUT_CONFIRMED_BRACKET.includes(division)) {
+  if (division === '10ma' || division === '9na') {
     return null;
   }
   return [1, 2];
