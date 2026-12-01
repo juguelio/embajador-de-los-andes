@@ -9,7 +9,7 @@ function writeFixture(root: string, artifact: Record<string, unknown>) {
   writeFileSync(
     path.join(root, 'AGENTS.md'),
     [
-      '# Hualas Agent Instructions',
+      '# Embajador Agent Instructions',
       '## Mandatory Agent Gate',
       'planner implementer security club-context',
       'agent gate outcome',
@@ -98,7 +98,7 @@ describe('validate-agent-gate', () => {
   let root: string;
 
   beforeEach(() => {
-    root = mkdtempSync(path.join(tmpdir(), 'hualas-agent-gate-'));
+    root = mkdtempSync(path.join(tmpdir(), 'embajador-agent-gate-'));
   });
 
   afterEach(() => {
@@ -113,7 +113,7 @@ describe('validate-agent-gate', () => {
         planner: 'planned validation contract',
         implementer: 'implemented script and docs',
         security: 'reviewed privacy and secret handling',
-        'club-context': 'checked Hualas docs and route map impact',
+        'club-context': 'checked Embajador docs and route map impact',
       },
       clubContext: 'No route changes; route map does not need edits.',
       securityPrivacy: 'No secrets or private member data are stored.',
@@ -138,7 +138,7 @@ describe('validate-agent-gate', () => {
         planner: 'planned validation contract',
         implementer: 'implemented script and docs',
         security: 'reviewed privacy and secret handling',
-        'club-context': 'checked Hualas docs and route map impact',
+        'club-context': 'checked Embajador docs and route map impact',
       },
       clubContext: 'No route changes; route map does not need edits.',
       securityPrivacy: 'No secrets or private member data are stored.',
@@ -162,7 +162,7 @@ describe('validate-agent-gate', () => {
       classification: 'read-only documentation inspection',
       agents: {
         planner: 'classified task and confirmed no implementation needed',
-        'club-context': 'checked Hualas docs and route map impact',
+        'club-context': 'checked Embajador docs and route map impact',
       },
       clubContext: 'No route changes; route map does not need edits.',
       securityPrivacy: {
@@ -189,7 +189,7 @@ describe('validate-agent-gate', () => {
         planner: 'planned validation contract',
         implementer: 'implemented script and docs',
         security: 'reviewed privacy and secret handling',
-        'club-context': 'checked Hualas docs and route map impact',
+        'club-context': 'checked Embajador docs and route map impact',
       },
       clubContext: 'No route changes; route map does not need edits.',
       securityPrivacy: {
@@ -219,7 +219,7 @@ describe('validate-agent-gate', () => {
         planner: 'planned validation contract',
         implementer: 'implemented script and docs',
         security: 'reviewed privacy and secret handling',
-        'club-context': 'checked Hualas docs and route map impact',
+        'club-context': 'checked Embajador docs and route map impact',
       },
       clubContext: {},
       securityPrivacy: {
@@ -250,7 +250,7 @@ describe('validate-agent-gate', () => {
         planner: 'planned validation contract',
         implementer: 'implemented script and docs',
         security: 'reviewed privacy and secret handling',
-        'club-context': 'checked Hualas docs and route map impact',
+        'club-context': 'checked Embajador docs and route map impact',
       },
       clubContext: 'No route changes; route map does not need edits.',
       securityPrivacy: 'No sensitive project values are stored.',

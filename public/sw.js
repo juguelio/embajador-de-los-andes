@@ -1,8 +1,8 @@
 /* eslint-disable no-restricted-globals */
 
-const CACHE_VERSION = 'hualas-v2';
+const CACHE_VERSION = 'embajador-v2';
 const OFFLINE_URL = '/offline.html';
-const PAGE_CACHE_PREFIX = '/__hualas_page_cache__';
+const PAGE_CACHE_PREFIX = '/__embajador_page_cache__';
 
 // Static assets that are safe to cache indefinitely (content-addressed by Next.js)
 const STATIC_PATTERNS = [
@@ -163,9 +163,9 @@ self.addEventListener('push', (event) => {
   try {
     payload = event.data.json();
   } catch (e) {
-    payload = { title: 'Hualas', body: event.data.text() };
+    payload = { title: 'Embajador', body: event.data.text() };
   }
-  const title = payload.title || 'Hualas';
+  const title = payload.title || 'Embajador';
   const options = {
     body: payload.body || '',
     icon: '/favicon.ico',

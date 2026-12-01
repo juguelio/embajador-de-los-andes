@@ -23,7 +23,7 @@ depend on Google Drive at runtime.
 
 ## Native Apps
 
-- iPhone: native SwiftUI app in `iphone/HualasMobile`; setup is in `iphone/README.md`.
+- iPhone: native SwiftUI app in `iphone/EmbajadorMobile`; setup is in `iphone/README.md`.
 - Android: native Kotlin/Compose app in `android`; setup is in `android/README.md`.
 - Both native apps talk to the backend through `/api/mobile/*` bearer-token endpoints.
 

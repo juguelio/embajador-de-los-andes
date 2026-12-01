@@ -52,7 +52,7 @@ describe('mobile auth login', () => {
   it('allows MEMBER login and returns a bearer token', async () => {
     mockUserFindUnique.mockResolvedValue({
       id: 'user_1',
-      email: 'member@hualas.com',
+      email: 'member@embajador.com',
       password: 'hashed-password',
       isActive: true,
       role: 'MEMBER',
@@ -67,7 +67,7 @@ describe('mobile auth login', () => {
         method: 'POST',
         headers: { 'content-type': 'application/json' },
         body: JSON.stringify({
-          email: 'member@hualas.com',
+          email: 'member@embajador.com',
           password: 'secret',
           platform: 'iOS',
           deviceName: 'iPhone 15',
@@ -96,7 +96,7 @@ describe('mobile auth login', () => {
   it('starts as PROFESSOR when the active profile is professor', async () => {
     mockUserFindUnique.mockResolvedValue({
       id: 'user_1',
-      email: 'prof@hualas.com',
+      email: 'prof@embajador.com',
       password: 'hashed-password',
       isActive: true,
       role: 'PROFESSOR',
@@ -111,7 +111,7 @@ describe('mobile auth login', () => {
         method: 'POST',
         headers: { 'content-type': 'application/json' },
         body: JSON.stringify({
-          email: 'prof@hualas.com',
+          email: 'prof@embajador.com',
           password: 'secret',
         }),
       })

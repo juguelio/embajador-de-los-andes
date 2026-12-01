@@ -5,7 +5,7 @@ import { join } from 'node:path';
 const require = createRequire(import.meta.url);
 const playwrightPackage =
   process.env.PLAYWRIGHT_CORE_PACKAGE ??
-  '/tmp/hualas-playwright/node_modules/playwright-core';
+  '/tmp/embajador-playwright/node_modules/playwright-core';
 const { chromium } = require(playwrightPackage);
 
 const baseURL = process.env.BASE_URL ?? 'http://127.0.0.1:3003';

@@ -48,7 +48,7 @@ Append to `.env`:
 ```
 NEXT_PUBLIC_VAPID_PUBLIC_KEY=<public key from previous step>
 VAPID_PRIVATE_KEY=<private key from previous step>
-VAPID_SUBJECT=mailto:contacto@hualas.com
+VAPID_SUBJECT=mailto:contacto@embajador.com
 ```
 
 - [ ] **Step 4: Document in README**
@@ -68,7 +68,7 @@ Then set in `.env`:
 
 - `NEXT_PUBLIC_VAPID_PUBLIC_KEY` — public key, exposed to the client.
 - `VAPID_PRIVATE_KEY` — private key, server only. Never commit.
-- `VAPID_SUBJECT` — `mailto:` URL identifying the operator (e.g. `mailto:contacto@hualas.com`).
+- `VAPID_SUBJECT` — `mailto:` URL identifying the operator (e.g. `mailto:contacto@embajador.com`).
 
 Keys are generated locally and not registered with any external service.
 ```
@@ -2489,12 +2489,12 @@ self.addEventListener('push', (event) => {
   try {
     payload = event.data.json();
   } catch {
-    payload = { title: 'Hualas', body: event.data.text() };
+    payload = { title: 'Embajador', body: event.data.text() };
   }
   const { title, body, url, data } = payload;
   event.waitUntil(
     Promise.all([
-      self.registration.showNotification(title || 'Hualas', {
+      self.registration.showNotification(title || 'Embajador', {
         body: body || '',
         icon: '/favicon.ico',
         data: { url: url || '/', ...data },

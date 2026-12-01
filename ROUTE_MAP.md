@@ -449,7 +449,7 @@ Native iPhone and Android clients use bearer-token auth through these
 
 ## Native App Code
 
-- iPhone app: `iphone/HualasMobile/`
+- iPhone app: `iphone/EmbajadorMobile/`
   - Setup and workflow: `iphone/README.md`
   - Uses `/api/mobile/*`.
 - Android app: `android/`

@@ -3,13 +3,13 @@ import { hash } from 'bcrypt';
 
 const databaseUrl = process.env.DATABASE_URL ?? '';
 const allowedLocalTargets = [
-  '127.0.0.1:55432/hualas_video',
-  'localhost:55432/hualas_video',
+  '127.0.0.1:55432/embajador_video',
+  'localhost:55432/embajador_video',
 ];
 
 if (!allowedLocalTargets.some((target) => databaseUrl.includes(target))) {
   throw new Error(
-    'seed-accounting-video-demo only runs against the local hualas_video database on port 55432.'
+    'seed-accounting-video-demo only runs against the local embajador_video database on port 55432.'
   );
 }
 
@@ -119,7 +119,7 @@ async function main() {
     ]);
 
   const counter = await createUser({
-    email: 'contaduria@hualas.demo',
+    email: 'contaduria@embajador.demo',
     name: 'Florencia',
     lastName: 'Cuentas',
     dni: '99000001',
@@ -131,7 +131,7 @@ async function main() {
   });
 
   const professorA = await createUser({
-    email: 'laura.prof@hualas.demo',
+    email: 'laura.prof@embajador.demo',
     name: 'Laura',
     lastName: 'Benitez',
     dni: '99000002',
@@ -142,7 +142,7 @@ async function main() {
   });
 
   const professorB = await createUser({
-    email: 'martin.prof@hualas.demo',
+    email: 'martin.prof@embajador.demo',
     name: 'Martin',
     lastName: 'Rojas',
     dni: '99000003',
@@ -154,7 +154,7 @@ async function main() {
 
   const families = await Promise.all([
     createUser({
-      email: 'ana.vidal@demo.hualas',
+      email: 'ana.vidal@demo.embajador',
       name: 'Ana',
       lastName: 'Vidal',
       dni: '99000101',
@@ -162,7 +162,7 @@ async function main() {
       address: 'Los Notros 124',
     }),
     createUser({
-      email: 'diego.soto@demo.hualas',
+      email: 'diego.soto@demo.embajador',
       name: 'Diego',
       lastName: 'Soto',
       dni: '99000102',
@@ -170,7 +170,7 @@ async function main() {
       address: 'Rudecindo Roca 832',
     }),
     createUser({
-      email: 'valeria.moyano@demo.hualas',
+      email: 'valeria.moyano@demo.embajador',
       name: 'Valeria',
       lastName: 'Moyano',
       dni: '99000103',
@@ -178,7 +178,7 @@ async function main() {
       address: 'Perito Moreno 415',
     }),
     createUser({
-      email: 'nicolas.arce@demo.hualas',
+      email: 'nicolas.arce@demo.embajador',
       name: 'Nicolas',
       lastName: 'Arce',
       dni: '99000104',
@@ -306,7 +306,7 @@ async function main() {
       date: atDay(16, 15),
       schedule: '15:00 a 18:00',
       description: 'Practica de tecnica y aseguramiento.',
-      geoLocation: 'Muro Hualas',
+      geoLocation: 'Muro Embajador',
       sportIcon: 'climbing',
     },
   });
@@ -708,7 +708,7 @@ async function main() {
         amount: pesos(68000),
         type: 'INCOME',
         category: 'Eventos',
-        description: 'Feria comunitaria Hualas',
+        description: 'Feria comunitaria Embajador',
         receiptNumber: 'REC-00131',
         createdById: counter.id,
       },
@@ -721,7 +721,7 @@ async function main() {
       monthlySalary: pesos(320000),
       bankName: 'Banco Patagonia',
       cbu: '0270000000000000000001',
-      alias: 'laura.hualas',
+      alias: 'laura.embajador',
       cuit: '27-99000002-1',
       notes: 'Coordina escuela infantil y travesias.',
     },
@@ -733,7 +733,7 @@ async function main() {
       monthlySalary: pesos(285000),
       bankName: 'Banco Provincia del Neuquen',
       cbu: '0970000000000000000002',
-      alias: 'martin.hualas',
+      alias: 'martin.embajador',
       cuit: '20-99000003-5',
       notes: 'Responsable de escalada.',
     },
@@ -787,7 +787,7 @@ async function main() {
   console.log(
     JSON.stringify(
       {
-        login: 'contaduria@hualas.demo',
+        login: 'contaduria@embajador.demo',
         password: 'Demo1234!',
         users: await prisma.user.count(),
         activities: await prisma.activity.count(),

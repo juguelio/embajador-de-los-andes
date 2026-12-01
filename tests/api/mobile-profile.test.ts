@@ -39,7 +39,7 @@ beforeEach(() => {
     appRole: 'MEMBER',
     user: {
       id: 'user_1',
-      email: 'member@hualas.com',
+      email: 'member@embajador.com',
       name: 'Marta',
       lastName: 'Paz',
       role: 'MEMBER',
@@ -54,7 +54,7 @@ describe('mobile profile route', () => {
   it('returns the editable profile fields', async () => {
     mockPrisma.user.findUnique.mockResolvedValue({
       id: 'user_1',
-      email: 'member@hualas.com',
+      email: 'member@embajador.com',
       name: 'Marta',
       lastName: 'Paz',
       dni: '12345678',
@@ -93,7 +93,7 @@ describe('mobile profile route', () => {
     mockPrisma.user.findUnique.mockResolvedValue(null);
     mockPrisma.user.update.mockResolvedValue({
       id: 'user_1',
-      email: 'member@hualas.com',
+      email: 'member@embajador.com',
       name: 'Marta',
       lastName: 'Paz',
       dni: '12345678',

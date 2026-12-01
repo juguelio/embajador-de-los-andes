@@ -1,4 +1,4 @@
-# Hualas Android API Contract
+# Embajador Android API Contract
 
 This document maps the current mobile backend routes to the Android app scope.
 

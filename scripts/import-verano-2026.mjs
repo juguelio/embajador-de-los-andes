@@ -2,7 +2,7 @@ import { execFileSync } from 'node:child_process';
 import { hash } from 'bcrypt';
 import { PrismaClient } from '@prisma/client';
 
-const WORKBOOK_PATH = 'Copia de VERANO HUALAS 2026-2.xlsx';
+const WORKBOOK_PATH = 'Copia de VERANO EMBAJADOR 2026-2.xlsx';
 const SHEET_NAME = 'VERANO 2026';
 const DEFAULT_PASSWORD = 'Test1234!';
 const MONTH_MS = 86400000;

@@ -1,6 +1,6 @@
-# Hualas Android
+# Embajador Android
 
-Native Android app for Hualas members and professors.
+Native Android app for Embajador members and professors.
 
 ## Scope
 
@@ -29,7 +29,7 @@ Admin, super-admin, and accounting management workflows remain web-only.
 - Android Studio with Android SDK Platform 35.
 - JDK 17.
 - Gradle wrapper files in this directory.
-- Network access to `https://hualas.vercel.app/` for `localDebug` builds.
+- Network access to `https://embajador.vercel.app/` for `localDebug` builds.
 
 If Gradle cannot find the Android SDK, set `ANDROID_HOME` or create `local.properties`:
 
@@ -41,9 +41,9 @@ sdk.dir=/home/negra/Android/Sdk
 
 Build flavors define the API base URL:
 
-- `local`: `https://hualas.vercel.app/` for phone and emulator smoke testing against the deployed backend.
-- `staging`: `https://hualas.vercel.app/` until a separate staging domain exists.
-- `production`: `https://hualas.vercel.app/`.
+- `local`: `https://embajador.vercel.app/` for phone and emulator smoke testing against the deployed backend.
+- `staging`: `https://embajador.vercel.app/` until a separate staging domain exists.
+- `production`: `https://embajador.vercel.app/`.
 
 Before release, split `staging` into its own backend domain if the project has one.
 

@@ -6,11 +6,11 @@ plugins {
 }
 
 android {
-    namespace = "com.hualas.mobile"
+    namespace = "com.embajadordelosandes.mobile"
     compileSdk = 35
 
     defaultConfig {
-        applicationId = "com.hualas.mobile"
+        applicationId = "com.embajadordelosandes.mobile"
         minSdk = 26
         targetSdk = 35
         versionCode = 1
@@ -40,15 +40,15 @@ android {
     productFlavors {
         create("local") {
             dimension = "environment"
-            buildConfigField("String", "API_BASE_URL", "\"https://hualas.vercel.app/\"")
+            buildConfigField("String", "API_BASE_URL", "\"https://embajador.vercel.app/\"")
         }
         create("staging") {
             dimension = "environment"
-            buildConfigField("String", "API_BASE_URL", "\"https://hualas.vercel.app/\"")
+            buildConfigField("String", "API_BASE_URL", "\"https://embajador.vercel.app/\"")
         }
         create("production") {
             dimension = "environment"
-            buildConfigField("String", "API_BASE_URL", "\"https://hualas.vercel.app/\"")
+            buildConfigField("String", "API_BASE_URL", "\"https://embajador.vercel.app/\"")
         }
     }
 

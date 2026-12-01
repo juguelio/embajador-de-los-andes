@@ -111,7 +111,7 @@ export async function generateMetadata() {
     ? `https://gateway.pinata.cloud/ipfs/${settings.favicon}`
     : undefined;
   return {
-    title: 'Hualas Club',
+    title: 'Embajador de los Andes',
     description: 'Club de montaña en San Martín de los Andes, Patagonia',
     icons: iconUrl ? [{ url: iconUrl }] : undefined,
   };
@@ -131,7 +131,7 @@ With:
 ```typescript
 export async function generateMetadata() {
   return {
-    title: 'Hualas Club',
+    title: 'Embajador de los Andes',
     description: 'Club de montaña en San Martín de los Andes, Patagonia',
     icons: [{ url: '/favicon.ico' }],
   };
@@ -151,7 +151,7 @@ Remove the `getSiteSettings` function entirely and remove the `prisma` import if
 - [ ] **Step 1: Delete the file**
 
 ```bash
-rm /home/silvia/ivan/Hualas/src/app/api/site-settings/route.ts
+rm /home/silvia/ivan/Embajador/src/app/api/site-settings/route.ts
 ```
 
 Expected: File removed from filesystem.
@@ -168,9 +168,9 @@ Expected: File removed from filesystem.
 - [ ] **Step 1: Delete both files**
 
 ```bash
-rm /home/silvia/ivan/Hualas/src/app/admin/site/page.tsx
-rm /home/silvia/ivan/Hualas/src/app/admin/site/site-settings-form.tsx
-rm -d /home/silvia/ivan/Hualas/src/app/admin/site
+rm /home/silvia/ivan/Embajador/src/app/admin/site/page.tsx
+rm /home/silvia/ivan/Embajador/src/app/admin/site/site-settings-form.tsx
+rm -d /home/silvia/ivan/Embajador/src/app/admin/site
 ```
 
 Expected: Directory and files removed.
@@ -209,7 +209,7 @@ model SiteSetting {
 - [ ] **Step 1: Generate migration**
 
 ```bash
-cd /home/silvia/ivan/Hualas && pnpm prisma migrate dev --name remove_site_setting
+cd /home/silvia/ivan/Embajador && pnpm prisma migrate dev --name remove_site_setting
 ```
 
 Expected: Migration file created automatically with SQL to drop the SiteSetting table. Review the generated SQL — it should contain `DROP TABLE "SiteSetting";`
@@ -263,7 +263,7 @@ Also remove the API route references (lines 246-254):
 - [ ] **Step 1: Install dependencies**
 
 ```bash
-cd /home/silvia/ivan/Hualas && pnpm install
+cd /home/silvia/ivan/Embajador && pnpm install
 ```
 
 Expected: Dependencies installed, no errors.
@@ -293,7 +293,7 @@ pnpm dev
 Expected: Development server starts. Visit `http://localhost:3000` and verify:
 
 - Navbar displays with the default logo visible
-- Page title is "Hualas Club"
+- Page title is "Embajador de los Andes"
 - No console errors about missing SiteSetting queries
 - Favicon appears in browser tab (if `/favicon.ico` exists, otherwise no favicon error)
 

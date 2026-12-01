@@ -5,7 +5,7 @@
     "planner": "Reviewed the implementation shape, script edge cases, and risks for automatic gate validation.",
     "implementer": "Implemented the validation script, package wiring, registry changes, docs updates, tests, and this task artifact.",
     "security": "Reviewed security and privacy wake terms and confirmed task artifacts must stay metadata-only.",
-    "club-context": "Confirmed Hualas product context requirements and that ROUTE_MAP.md does not need changes for this tooling task."
+    "club-context": "Confirmed Embajador product context requirements and that ROUTE_MAP.md does not need changes for this tooling task."
   },
   "clubContext": {
     "productArea": "Agent workflow and project maintenance",

@@ -2,7 +2,7 @@
 
 Checklist único, ordenado por riesgo. Actualizar en el lugar, no crear archivos por día.
 
-Estado de la base: fork de `p2pdevmedia/Hualas` rebrandeado a Embajador de los Andes.
+Estado de la base: fork de `p2pdevmedia/Embajador` rebrandeado a Embajador de los Andes.
 Web (`src/`) compila, pasa tests y sirve en local. Clientes nativos sin rebrandear.
 
 ---
@@ -23,7 +23,7 @@ Web (`src/`) compila, pasa tests y sirve en local. Clientes nativos sin rebrande
 ## 3. Marca y contenido (riesgo medio)
 
 - [ ] **`AGENTS.md` y `CLAUDE.md`**: siguen con el texto y la marca del producto anterior. Son archivos protegidos; requieren aprobación humana para reemplazarse. Mientras tanto la referencia vigente es `docs/00-contexto-agentes.md`.
-- [ ] **Clientes nativos `iphone/` y `android/`**: 466 de las 689 ocurrencias de la marca anterior viven acá (bundle IDs, package `com.hualas.mobile`, labels, assets, tests). Decidir: rebrandear o eliminar. No se tocaron.
+- [ ] **Clientes nativos `iphone/` y `android/`**: 466 de las 689 ocurrencias de la marca anterior viven acá (bundle IDs, package `com.embajadordelosandes.mobile`, labels, assets, tests). Decidir: rebrandear o eliminar. No se tocaron.
 - [ ] **`src/lib/sport-icons.ts`**: el catálogo de íconos sigue siendo de actividades de montaña (escalada, kayak, montañismo, senderismo, campamento, huerta). Falta un set de fútbol; no se cambió para no romper imagen/label.
 - [ ] **Contacto oficial**: `CLUB_CONTACT_EMAIL`, `CLUB_WHATSAPP_*`, `CLUB_INSTAGRAM_*`, `CLUB_YOUTUBE_URL` en `null`. El footer y la página de contacto se ocultan solos; el formulario de contacto muestra "canal en preparación" en lugar de un `mailto:` vacío.
 - [ ] **Dominio público**: sin definir. `robots.txt` y `sitemap.xml` sin configurar para producción.
@@ -56,4 +56,4 @@ Postgres local aislado: `~/.hermes/cache/scratch/embajador-pg`, puerto 55432,
 base `embajador`, esquema aplicado con `prisma db push`.
 
 Barrido de marca sobre el DOM renderizado (8 rutas públicas): 0 ocurrencias de
-`hualas`, 0 de `montaña`, `Embajador` presente en todas.
+`embajador`, 0 de `montaña`, `Embajador` presente en todas.

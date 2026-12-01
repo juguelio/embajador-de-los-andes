@@ -1,7 +1,7 @@
 # Accounting Section Design
 
 **Date:** 2026-04-27
-**Project:** Hualas Club Management System
+**Project:** Embajador de los Andes Management System
 
 ---
 

@@ -7,7 +7,7 @@
 
 ## Overview
 
-Hualas users (members, professors, accountants, admins) need to find out about events that affect them — a new day on an activity they joined, a pickup notice on a day they teach, a payment that was approved, a chat message, an activity that just hit its capacity. Today the only channel is opening the app and looking around.
+Embajador users (members, professors, accountants, admins) need to find out about events that affect them — a new day on an activity they joined, a pickup notice on a day they teach, a payment that was approved, a chat message, an activity that just hit its capacity. Today the only channel is opening the app and looking around.
 
 This system adds two complementary channels:
 

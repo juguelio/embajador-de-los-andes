@@ -1,4 +1,4 @@
-[main] Esta es la experiencia web real para profesores en Hualas.
+[main] Esta es la experiencia web real para profesores en Embajador.
 
 [profesores] La profesora entra con su perfil y llega a su agenda. Desde ahi ve las jornadas asignadas, el grupo, el horario, el lugar y el estado de asistencia.
 

@@ -1,4 +1,4 @@
-# Hualas iPhone App
+# Embajador iPhone App
 
 SwiftUI scaffold for the native iOS client that talks to the Next.js backend through `/api/mobile/*`.
 
@@ -81,9 +81,9 @@ professor's assigned groups.
 
 ## Xcode setup
 
-- Open `iphone/HualasMobile.xcodeproj` in Xcode.
-- Select the `HualasMobile` target and choose your Apple Development team.
-- For a physical iPhone, change `API_BASE_URL` in `iphone/HualasMobile/Info.plist` to the IP or tunnel URL of your Mac, not `localhost`.
+- Open `iphone/EmbajadorMobile.xcodeproj` in Xcode.
+- Select the `EmbajadorMobile` target and choose your Apple Development team.
+- For a physical iPhone, change `API_BASE_URL` in `iphone/EmbajadorMobile/Info.plist` to the IP or tunnel URL of your Mac, not `localhost`.
 - Keep Push Notifications capability enabled and Remote Notifications in Background Modes.
 - Install and run on the connected iPhone from Xcode.
 

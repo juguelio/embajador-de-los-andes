@@ -20,8 +20,10 @@ import PushManager from './notifications/push-manager';
 import { useNotifications } from './notifications/notifications-context';
 import ProfileSwitcher from './profile-switcher';
 
-const IPFS_HASH = 'QmToPhMQe1dqt7aVAoPumwkqyRhR2EjnvCmw1stPjCpvq3';
-const defaultLogo = `https://gateway.pinata.cloud/ipfs/${IPFS_HASH}/`;
+// Logo del club servido localmente. Antes apuntaba a un gateway IPFS con el
+// asset del producto anterior: dependencia externa ajena y riesgo de que
+// desapareciera. El archivo vive en public/logo-embajador.png.
+const defaultLogo = '/logo-embajador.png';
 
 const AVATAR_COLORS = [
   'bg-rose-500',

@@ -2,7 +2,7 @@
 
 Este archivo replica el contenido que corresponde a `AGENTS.md` / `CLAUDE.md`.
 Esos dos archivos son de instrucciones protegidas y **todavía contienen el texto y
-la marca del producto anterior (Hualas)**; quedan pendientes de aprobación humana
+la marca del producto anterior (Embajador)**; quedan pendientes de aprobación humana
 para reemplazarlos. Mientras tanto, este documento es la referencia vigente.
 
 Antes de empezar cualquier tarea, leer:

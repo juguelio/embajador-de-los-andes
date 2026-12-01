@@ -41,10 +41,10 @@ jest.mock('@/lib/mercadopago', () => ({
   }),
   getMercadoPagoNotificationUrl: jest
     .fn()
-    .mockReturnValue('https://hualas.example/api/mercadopago/notifications'),
+    .mockReturnValue('https://embajador.example/api/mercadopago/notifications'),
   getMercadoPagoReturnBaseUrl: jest
     .fn()
-    .mockReturnValue('https://hualas.example'),
+    .mockReturnValue('https://embajador.example'),
 }));
 
 jest.mock('mercadopago', () => {
@@ -122,7 +122,7 @@ const SESSION = {
   appRole: 'MEMBER',
   user: {
     id: 'user_1',
-    email: 'member@hualas.com',
+    email: 'member@embajador.com',
     name: 'Marta',
     lastName: 'Paz',
   },

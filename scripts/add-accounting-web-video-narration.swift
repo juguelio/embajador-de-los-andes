@@ -5,7 +5,7 @@ let rootURL = URL(fileURLWithPath: FileManager.default.currentDirectoryPath)
 let sourceVideoURL = rootURL.appendingPathComponent("docs/video-contadores-web.mp4")
 let narrationTextURL = rootURL.appendingPathComponent("docs/video-contadores-web-narracion.txt")
 let narrationAudioURL = FileManager.default.temporaryDirectory
-  .appendingPathComponent("hualas-contadores-web-narracion.aiff")
+  .appendingPathComponent("embajador-contadores-web-narracion.aiff")
 let outputURL = rootURL.appendingPathComponent("docs/video-contadores-web-con-voz.mp4")
 
 let say = Process()

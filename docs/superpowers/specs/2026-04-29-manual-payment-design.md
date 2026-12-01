@@ -6,7 +6,7 @@
 
 ## 1. Overview
 
-Add a manual bank transfer payment method to the Hualas activity checkout flow. Customers upload proof of bank transfer during checkout, are instantly registered for the activity, and payment remains pending until an accountant manually validates the proof.
+Add a manual bank transfer payment method to the Embajador activity checkout flow. Customers upload proof of bank transfer during checkout, are instantly registered for the activity, and payment remains pending until an accountant manually validates the proof.
 
 This feature integrates with the existing Payment infrastructure and accounting dashboard.
 
@@ -93,7 +93,7 @@ We'll extend the `rawData` JSON field to store:
 {
   "accountantComments": "Payment reference not visible, please resubmit",
   "reviewedAt": "2026-04-29T10:30:00Z",
-  "reviewedBy": "admin@hualas.com",
+  "reviewedBy": "admin@embajador.com",
   "previousRejections": 1
 }
 ```
@@ -339,14 +339,14 @@ Store in `Payment.rawData` as nested object:
     },
     {
       "action": "reviewed",
-      "by": "admin@hualas.com",
+      "by": "admin@embajador.com",
       "at": "2026-04-29T10:30:00Z",
       "result": "rejected",
       "comment": "Image too blurry"
     },
     {
       "action": "reviewed",
-      "by": "admin@hualas.com",
+      "by": "admin@embajador.com",
       "at": "2026-04-29T11:15:00Z",
       "result": "approved"
     }
@@ -373,7 +373,7 @@ Example:
 "Transfer to: Banco Hipotecario
 Account: 1234567890
 CUIT: 20-12345678-9
-Concept: Club Hualas - [Activity Name]
+Concept: Club Embajador de los Andes - [Activity Name]
 "
 ```
 

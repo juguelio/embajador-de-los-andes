@@ -71,7 +71,7 @@ jest.mock('@/lib/prisma', () => ({
           id: 'user_1',
           name: 'Test User',
           lastName: null,
-          email: 'test@hualas.com',
+          email: 'test@embajador.com',
         },
         members: [],
       }),
@@ -82,7 +82,7 @@ jest.mock('@/lib/prisma', () => ({
           id: 'user_1',
           name: 'Test User',
           lastName: null,
-          email: 'test@hualas.com',
+          email: 'test@embajador.com',
         },
         members: [],
       }),
@@ -101,7 +101,7 @@ function makeProofFile() {
   return new File(['dummy'], 'proof.pdf', { type: 'application/pdf' });
 }
 
-const USER = { id: 'user_1', email: 'test@hualas.com', name: 'Test User' };
+const USER = { id: 'user_1', email: 'test@embajador.com', name: 'Test User' };
 const CHILD_ID = 'child_abc';
 const ACTIVITY_ID = 'act_xyz';
 

@@ -34,7 +34,7 @@ The application helps club operators manage:
 - Mercado Pago
 - Vercel Blob
 - Pinata/IPFS for site assets
-- native iPhone app in `iphone/HualasMobile`
+- native iPhone app in `iphone/EmbajadorMobile`
 - native Android app in `android`
 - pnpm
 
@@ -197,7 +197,7 @@ Database integrity notes:
 - Do not leave new functionality discoverable only by reading the source tree; future agents should be able to find it from the context and route map first.
 - Before finishing a task, run `pnpm format:check` and attempt `pnpm build`; if repo-wide Prettier reports unrelated existing files, ensure touched files pass and report the remaining debt. If either cannot run or fails because of environment constraints, report the exact command and reason.
 - For native mobile clients, use `/api/mobile/*` and bearer-token auth, not NextAuth cookie routes.
-- iPhone code lives under `iphone/HualasMobile`; Android code lives under `android`.
+- iPhone code lives under `iphone/EmbajadorMobile`; Android code lives under `android`.
 - Reuse existing components and patterns before creating new ones.
 - Do not introduce large dependencies unless clearly justified.
 - Never commit secrets or `.env` files.

@@ -1,4 +1,4 @@
-# Hualas Claude Instructions
+# Embajador Claude Instructions
 
 Before starting any task, read:
 
@@ -29,6 +29,6 @@ Do not use all agents by default.
 - Every new feature, route, API endpoint, data model, role flow, mobile capability, env var, or important behavior change must update the relevant docs in the same task.
 - Check `PROJECT_CONTEXT.md`, `ROUTE_MAP.md`, `.agent-registry.yaml`, platform READMEs/contracts, and `README.md` so future agents can understand what exists without scanning the whole app.
 - Before finishing, run `pnpm format:check` and attempt `pnpm build`; if repo-wide Prettier reports unrelated existing files, ensure touched files pass and report the remaining debt. If either command cannot run or fails for environment reasons, report the exact command and reason.
-- iPhone work lives under `iphone/HualasMobile` and should follow `iphone/README.md`.
+- iPhone work lives under `iphone/EmbajadorMobile` and should follow `iphone/README.md`.
 - Android work lives under `android` and should follow `android/README.md` plus `android/API_CONTRACT.md`.
 - Native apps use `/api/mobile/*` with bearer-token auth, not NextAuth cookie routes.

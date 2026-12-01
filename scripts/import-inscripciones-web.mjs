@@ -13,11 +13,11 @@ const SHEET_TO_ACTIVITY = new Map([
   ['EDM Verano 25-26', 'Escuela de Montaña Verano Día'],
   ['EDM Primavera 2025', 'EDM Primavera 2025'],
   ['EDM Invierno 2025', 'EDM Invierno 2025'],
-  ['Gimnasio', 'Gym Hualas'],
+  ['Gimnasio', 'Gym Embajador'],
   ['Montañismo', 'Montañismo'],
   ['Palestra y Escalada Infantil', 'Palestra'],
   ['Hockey', 'Hockey'],
-  ['Jornadas', 'Jornadas Hualas'],
+  ['Jornadas', 'Jornadas Embajador'],
 ]);
 
 const prisma = new PrismaClient();

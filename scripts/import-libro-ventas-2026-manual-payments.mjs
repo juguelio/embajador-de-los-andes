@@ -506,7 +506,7 @@ async function main() {
           id: orderId,
           responsibleUserId: item.userId,
           responsibleName: item.responsibleName,
-          responsibleEmail: item.responsibleEmail ?? 'sin-email@hualas.local',
+          responsibleEmail: item.responsibleEmail ?? 'sin-email@embajador.local',
           periodMonth: item.periodMonth,
           periodYear: item.periodYear,
           status: 'PAID',
@@ -519,7 +519,7 @@ async function main() {
         update: {
           responsibleUserId: item.userId,
           responsibleName: item.responsibleName,
-          responsibleEmail: item.responsibleEmail ?? 'sin-email@hualas.local',
+          responsibleEmail: item.responsibleEmail ?? 'sin-email@embajador.local',
           periodMonth: item.periodMonth,
           periodYear: item.periodYear,
           status: 'PAID',

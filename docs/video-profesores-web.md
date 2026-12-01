@@ -29,11 +29,11 @@ Este video usa capturas reales de la experiencia web de profesor, renderizadas d
 
 ## Reproducir
 
-La semilla demo esta protegida para correr solo contra `hualas_video` en `127.0.0.1:55432`.
+La semilla demo esta protegida para correr solo contra `embajador_video` en `127.0.0.1:55432`.
 
 ```bash
-DATABASE_URL='postgresql://postgres@127.0.0.1:55432/hualas_video' node scripts/seed-professor-web-video-demo.mjs
+DATABASE_URL='postgresql://postgres@127.0.0.1:55432/embajador_video' node scripts/seed-professor-web-video-demo.mjs
 BASE_URL='http://127.0.0.1:3003' node scripts/capture-professor-web-video.mjs
 swift scripts/render-professor-web-video.swift
-/tmp/hualas-voice-venv311/bin/f5-tts_infer-cli --config /Users/dexter/projects/axel/f5/f5-spanish-axel-multiref.toml --gen_file docs/video-profesores-web-axel-gen.txt --output_dir docs --output_file video-profesores-web-axel.wav --remove_silence --speed 1.08
+/tmp/embajador-voice-venv311/bin/f5-tts_infer-cli --config /Users/dexter/projects/axel/f5/f5-spanish-axel-multiref.toml --gen_file docs/video-profesores-web-axel-gen.txt --output_dir docs --output_file video-profesores-web-axel.wav --remove_silence --speed 1.08
 ```
